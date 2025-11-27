@@ -1,0 +1,18 @@
+{
+  "name": "number-matching-game",
+  "version": "1.0.0",
+  "description": "숫자 매칭 게임",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["game", "phaser", "matching"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {}
+}
+
